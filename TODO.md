@@ -29,6 +29,7 @@
   trip, timetable time) and threshold, remembered 24 h in /data; new alerts fire one event per line
   (5 at most), the first reading ever only learns the current alerts.
 - No scene action in v1.
+- 2026-12-08 — Logo: permitted; https://www.gotransit.com/en site logo (assets.metrolinx.com brand assets GO Type_Standard_Brand_GO_State_Black svg, the Organization logo declared by the site, copied as is to assets/logo.svg); https://www.gotransit.com/en/terms-and-conditions read: no logo or trademark clause; holder read in the footer: Copyright © Metrolinx 2026.
 
 ## Left from review r1 (minor)
 

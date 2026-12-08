@@ -101,3 +101,5 @@ hourly limit reached, codes ignored, stations unknown to the API, no access to t
 ## Privacy
 
 The only service called is `api.openmetrolinx.com`. The location of your house is never read.
+
+GO Transit and its logo are trademarks of Metrolinx. This integration is unofficial and is not affiliated with, endorsed or sponsored by Metrolinx.

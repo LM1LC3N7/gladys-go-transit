@@ -6,6 +6,10 @@ uses [semantic versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- Cover: the official logo of GO Transit (with its trademark notice)
+
 ## [0.1.2] - 2026-12-03
 
 ### Security

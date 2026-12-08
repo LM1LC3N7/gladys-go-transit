@@ -107,3 +107,5 @@ horaire atteint, codes ignorés, gares inconnues de l’API, pas d’accès aux 
 ## Vie privée
 
 Le seul service appelé est `api.openmetrolinx.com`. La position de votre maison n’est jamais lue.
+
+GO Transit et son logo sont des marques de Metrolinx. Cette intégration est non officielle, sans lien avec Metrolinx ni approuvée par Metrolinx.

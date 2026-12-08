@@ -28,3 +28,5 @@ decisions.
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+GO Transit and its logo are trademarks of Metrolinx. This integration is unofficial and is not affiliated with, endorsed or sponsored by Metrolinx.

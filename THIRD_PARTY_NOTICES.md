@@ -16,3 +16,5 @@ Metrolinx, used only to say which service the integration reads.
 
 No third-party code is copied or ported. The only runtime dependency is
 `@gladysassistant/integration-sdk` (Apache-2.0), installed from npm.
+
+GO Transit and its logo are trademarks of Metrolinx. This integration is unofficial and is not affiliated with, endorsed or sponsored by Metrolinx.
